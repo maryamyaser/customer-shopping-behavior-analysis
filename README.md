@@ -1,4 +1,4 @@
-# customer-shopping-behavior-analysis
+# Customer Shopping Behavior Analysis
 
 ## Overview
 An exploratory data analysis (EDA) of 50,000 e-commerce customers, aimed at understanding spending behavior and identifying customers at risk of churn.
@@ -24,6 +24,13 @@ Source: [E-Commerce Customer Segmentation (Kaggle)](https://www.kaggle.com/datas
 - The average churn risk score rises from about 22 to 46 after 90 days without a purchase.
 - Dissatisfied customers with many complaints have the highest churn risk.
 - Age, gender and income show little or no relationship with spending.
+  
+  ![Total spending by loyalty tier](loyalty_spending.png)
+
+  ![Churn risk by time since last purchase](churn_risk.png)
+
+  ![Churn risk by satisfaction and complaints](satisfaction_churn.png)
+
 
 ## Recommendations
 - Contact customers before they reach 90 days of inactivity.
@@ -39,11 +46,6 @@ Python, Pandas, Matplotlib, Seaborn, Google Colab
 ## Files
 - `analysis.ipynb`: the full analysis with code, charts and insights.
 
--  ![Total spending by loyalty tier](loyalty_spending.png)
-
--  ![Churn risk by time since last purchase](churn_risk.png)
-
--  ![Churn risk by satisfaction and complaints](satisfaction_churn.png)
 
 
 
