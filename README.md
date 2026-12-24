@@ -38,3 +38,13 @@ Python, Pandas, Matplotlib, Seaborn, Google Colab
 
 ## Files
 - `analysis.ipynb`: the full analysis with code, charts and insights.
+
+-  ![Total spending by loyalty tier](loyalty_spending.png)
+
+-  ![Churn risk by time since last purchase](churn_risk.png)
+
+-  ![Churn risk by satisfaction and complaints](satisfaction_churn.png)
+
+
+
+
